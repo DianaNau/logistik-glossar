@@ -5,7 +5,7 @@
                                                                                          
   const router = Router();                                                               
                                                                                          
-  // GET /api/entries                                                                    
+                                                                 
   router.get('/', (req: Request, res: Response) => {
     let entries = readEntries();                                                         
                                                                                          
@@ -22,7 +22,7 @@
     res.json(entries);                                                                   
   });             
                                                                                          
-  // GET /api/entries/:id                                                                
+                                                                
   router.get('/:id', (req: Request, res: Response) => {
     const entries = readEntries();                                                       
     const entry = entries.find((e) => e.id === req.params.id);                           
@@ -35,7 +35,7 @@
     res.json(entry);                                                                     
   });
                                                                                          
-  // POST /api/entries                                                                   
+                                                                   
   router.post('/', (req: Request, res: Response) => {                                    
     const { term, definition, category, imageUrl, youtubeUrl } = req.body;               
                                                                                          
@@ -61,7 +61,7 @@
     res.status(201).json(newEntry);                                                      
   });                                                                                    
                                                                                          
-  // PUT /api/entries/:id                                                                
+                                                               
   router.put('/:id', (req: Request, res: Response) => {
     const entries = readEntries();                                                       
     const index = entries.findIndex((e) => e.id === req.params.id);                      
@@ -86,7 +86,7 @@
     res.json(entries[index]);                                                            
   });                                                                                    
                   
-  // DELETE /api/entries/:id                                                             
+                                                            
   router.delete('/:id', (req: Request, res: Response) => {
     const entries = readEntries();                                                       
     const filtered = entries.filter((e) => e.id !== req.params.id);                      
