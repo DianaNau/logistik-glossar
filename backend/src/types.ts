@@ -6,4 +6,7 @@ export interface GlossaryEntry {
     imageUrl?: string;
     youtubeUrl?: string;
     createdAt: string;
+    abbreviation?: string;
+    synonyms?: string[];
+    tags?: string[];
 }

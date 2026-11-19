@@ -1,9 +1,19 @@
 [
   {
-    "id": "7cd62632-227d-4392-8387-52beab4b392d",
+    "id": "1",
     "term": "Wechselbrücke",
     "definition": "Auswechselbarer Aufbau eines LKW",
     "category": "Transport",
-    "createdAt": "2026-11-08T18:28:31.970Z"
+    "abbreviation": "WB",
+    "synonyms": [
+      "Wechselaufbau",
+      "Wechselbehälter"
+    ],
+    "tags": [
+      "LKW",
+      "Transport",
+      "Logistik"
+    ],
+    "createdAt": "2026-11-19"
   }
 ]
