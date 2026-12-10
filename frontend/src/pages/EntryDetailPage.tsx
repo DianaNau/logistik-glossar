@@ -71,6 +71,9 @@ function EntryDetailPage() {
       <h2>{entry.term}</h2>
 
       <p>{entry.definition}</p>
+            {entry.imageUrl && (
+        <img src={entry.imageUrl} alt={entry.term} className='entry-image' />
+      )}
 
       {entry.abbreviation && (
         <p><strong>Abkürzung:</strong> {entry.abbreviation}</p>

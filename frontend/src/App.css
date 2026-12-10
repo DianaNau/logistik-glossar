@@ -182,3 +182,7 @@
     border-right-color: var(--border);
   }
 }
+.entry-image {
+  max-width: 100%;
+  height: auto;
+}
