@@ -2,8 +2,8 @@
   {
     "id": "1",
     "term": "Wechselbrücke",
-    "definition": "Auswechselbarer Aufbau eines LKW",
-    "category": "Transport",
+    "definition": "Austauschbarer Ladungsträger auf Stützbeinen ohne eigenes Fahrwerk.",
+    "category": "Aufbauten",
     "abbreviation": "WB",
     "synonyms": [
       "Wechselaufbau",
@@ -11,9 +11,292 @@
     ],
     "tags": [
       "LKW",
-      "Transport",
-      "Logistik"
+      "Aufbau",
+      "Ladungsträger"
     ],
+    "imageUrl": "https://cdn.prod.website-files.com/64818bdf84938643d6f179be/6548d777c4a2a81970460a3b_wechselbr%C3%BCcke.webp",
     "createdAt": "2026-11-19"
+  },
+  {
+    "id": "2",
+    "term": "Frachtzahler",
+    "definition": "Trägt die Frachtkosten. Das kann der Absender oder der Empfänger sein, festgelegt über die Frankatur (frei Haus/unfrei).",
+    "category": "Kosten",
+    "tags": [
+      "Frachtkosten",
+      "Frankatur"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "3",
+    "term": "Frachtführer",
+    "definition": "Verpflichtet sich vertraglich, das Gut zu befördern und abzuliefern.",
+    "category": "Beteiligte",
+    "tags": [
+      "Beförderung",
+      "Vertrag"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "4",
+    "term": "Transporteur",
+    "definition": "Damit ist der ausführende Frachtführer gemeint.",
+    "category": "Beteiligte",
+    "synonyms": [
+      "ausführender Frachtführer"
+    ],
+    "tags": [
+      "Beförderung"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "5",
+    "term": "Spediteur",
+    "definition": "Organisiert die Beförderung für den Kunden, kann sie auch selbst ausführen.",
+    "category": "Beteiligte",
+    "tags": [
+      "Organisation",
+      "Beförderung"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "6",
+    "term": "Plane",
+    "definition": "Aufbau mit Planwänden, seitlich und von oben beladbar, flexibel für Paletten und Stückgut.",
+    "category": "Aufbauten",
+    "tags": [
+      "LKW",
+      "Aufbau",
+      "Paletten"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "7",
+    "term": "Koffer",
+    "definition": "Aufbau mit fest verschlossenen Wänden.",
+    "category": "Aufbauten",
+    "tags": [
+      "LKW",
+      "Aufbau"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "8",
+    "term": "Tank",
+    "definition": "Geschlossener Behälteraufbau für Flüssigkeiten.",
+    "category": "Aufbauten",
+    "tags": [
+      "LKW",
+      "Aufbau",
+      "Flüssigkeiten"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "9",
+    "term": "Auftrag",
+    "definition": "Vereinbarung zwischen Kunde und Dienstleister darüber, was wann wohin zu welchem Preis befördert wird.",
+    "category": "Grundbegriffe",
+    "tags": [
+      "Kunde",
+      "Vertrag"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "10",
+    "term": "Sendung",
+    "definition": "Gut, das ein Absender an einen Empfänger schickt (mit Frachtbrief).",
+    "category": "Grundbegriffe",
+    "tags": [
+      "Absender",
+      "Empfänger",
+      "Frachtbrief"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "11",
+    "term": "Transport",
+    "definition": "Physische Bewegung von A nach B.",
+    "category": "Grundbegriffe",
+    "tags": [
+      "Beförderung"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "12",
+    "term": "Tour",
+    "definition": "Geplante Fahrt eines Fahrzeugs bzw. Fahrers mit mehreren Lade- und Entladestopps.",
+    "category": "Grundbegriffe",
+    "tags": [
+      "Planung",
+      "Fahrer",
+      "Disposition"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "13",
+    "term": "Schüttgut",
+    "definition": "Loses, rieselfähiges Gut ohne Verpackung (Sand, Kies, Getreide).",
+    "category": "Ladung",
+    "tags": [
+      "Ladungsart"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "14",
+    "term": "Komplettladung",
+    "definition": "Ladung, bei der ein Kunde den Lkw allein nutzt.",
+    "category": "Ladung",
+    "abbreviation": "FTL",
+    "synonyms": [
+      "Full Truck Load"
+    ],
+    "tags": [
+      "Ladungsart",
+      "LKW"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "15",
+    "term": "Ladung",
+    "definition": "Alles, was sich auf einem Fahrzeug befindet.",
+    "category": "Ladung",
+    "tags": [
+      "Fahrzeug"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "16",
+    "term": "Fracht",
+    "definition": "1. das beförderte Gut, 2. der Preis für die Beförderung.",
+    "category": "Kosten",
+    "tags": [
+      "Gut",
+      "Preis"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "17",
+    "term": "Stückgut",
+    "definition": "Einzelnes Gut (Paletten, Kisten, Fässer).",
+    "category": "Ladung",
+    "tags": [
+      "Ladungsart",
+      "Paletten"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "18",
+    "term": "Unterfrachtführer",
+    "definition": "Frachtführer, den ein anderer Frachtführer als Subunternehmer beauftragt.",
+    "category": "Beteiligte",
+    "tags": [
+      "Subunternehmer",
+      "Beförderung"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "19",
+    "term": "Disposition",
+    "definition": "Planung und Steuerung von Aufträgen, Touren, Fahrzeugen und Fahrern.",
+    "category": "Grundbegriffe",
+    "tags": [
+      "Planung",
+      "Tour",
+      "Fahrer"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "20",
+    "term": "Teilladung",
+    "definition": "Ladung, die nur einen Teil des Lkw belegt.",
+    "category": "Ladung",
+    "abbreviation": "LTL",
+    "synonyms": [
+      "Less than Truck Load"
+    ],
+    "tags": [
+      "Ladungsart",
+      "LKW"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "21",
+    "term": "CMR-Frachtbrief",
+    "definition": "Internationaler Frachtbrief und zugleich Abkommen für grenzüberschreitende Straßentransporte.",
+    "category": "Dokumente",
+    "abbreviation": "CMR",
+    "tags": [
+      "Frachtbrief",
+      "international"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "22",
+    "term": "Lieferschein",
+    "definition": "Begleitpapier mit Art und Menge der gelieferten Ware.",
+    "category": "Dokumente",
+    "tags": [
+      "Begleitpapier",
+      "Ware"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "23",
+    "term": "Ablieferquittung",
+    "definition": "Bestätigung, dass die Sendung beim Empfänger abgeliefert wurde.",
+    "category": "Dokumente",
+    "abbreviation": "POD",
+    "synonyms": [
+      "Proof of Delivery"
+    ],
+    "tags": [
+      "Ablieferung",
+      "Nachweis"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "24",
+    "term": "Avis",
+    "definition": "Vorankündigung einer Lieferung oder Abholung an den Empfänger.",
+    "category": "Dokumente",
+    "tags": [
+      "Ankündigung",
+      "Empfänger"
+    ],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "25",
+    "term": "Frankatur",
+    "definition": "Regelung, wer die Frachtkosten trägt.",
+    "category": "Kosten",
+    "tags": [
+      "Frachtkosten",
+      "frei Haus",
+      "unfrei"
+    ],
+    "createdAt": "2026-12-10"
   }
 ]
