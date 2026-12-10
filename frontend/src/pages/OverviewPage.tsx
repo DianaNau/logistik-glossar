@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import type { GlossaryEntry } from '../types'
+import { Link } from 'react-router'
 
 function OverviewPage() {
 
@@ -128,7 +129,9 @@ function OverviewPage() {
         {filteredEntries.map((entry) => (
 
           <li key={entry.id}>
-            <strong>{entry.term}</strong>: {entry.definition}
+            <Link to={'/entry/' + entry.id}>
+              <strong>{entry.term}</strong>
+            </Link>: {entry.definition}
           </li>
 
         ))}
