@@ -1,19 +1,25 @@
 
 import './App.css'
+import { Routes, Route } from 'react-router'
 import OverviewPage from './pages/OverviewPage'
+import EntryDetailPage from './pages/EntryDetailPage'
+import NewEntryPage from './pages/NewEntryPage'
+
+
+
 
 function App() {
-
-
-
-
-
   return (
     <div className="app-container">
       <h1>Logistik-Glossar</h1>
-      <OverviewPage />
+
+      <Routes>
+        <Route path="/" element={<OverviewPage />} />
+        <Route path="/entry/:id" element={<EntryDetailPage />} />
+        <Route path="/new" element={<NewEntryPage />} />
+      </Routes>
     </div>
   )
-  }
+}
 
 export default App
