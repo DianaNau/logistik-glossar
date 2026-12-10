@@ -44,6 +44,14 @@ function OverviewPage() {
 
   }, [])
 
+    // Liste aller Kategorien, ohne doppelte
+  const categories: string[] = []
+  for (const entry of entries) {
+    if (entry.category && !categories.includes(entry.category)) {
+      categories.push(entry.category)
+    }
+  }
+
 
 
   // 3. Einträge durchsuchen
@@ -51,6 +59,11 @@ function OverviewPage() {
 
     // Suchbegriff in Kleinbuchstaben umwandeln
     const searchTerm = search.toLowerCase()
+
+  // Nach Kategorie filtern
+    if (selectedCategory && entry.category !== selectedCategory) {
+      return false
+    }
 
     // 1. Begriff durchsuchen
     if (entry.term.toLowerCase().includes(searchTerm)) {
@@ -141,11 +154,10 @@ function OverviewPage() {
   }
 
 
-  // 5. Oberfläche anzeigen
+    // 5. Oberfläche anzeigen
   return (
 
     <div>
-  
 
       <input
         type="text"
@@ -154,11 +166,25 @@ function OverviewPage() {
         onChange={(e) => setSearch(e.target.value)}
       />
 
+      <select
+        value={selectedCategory}
+        onChange={(e) => setSelectedCategory(e.target.value)}
+      >
+        <option value="">Alle Kategorien</option>
+        {categories.map((category) => (
+          <option key={category} value={category}>
+            {category}
+          </option>
+        ))}
+      </select>
+
       {content}
 
     </div>
 
   )
+
+  
 }
 
 export default OverviewPage 
