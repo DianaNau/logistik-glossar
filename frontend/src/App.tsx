@@ -4,6 +4,7 @@ import { Routes, Route, Link } from 'react-router'
 import OverviewPage from './pages/OverviewPage'
 import EntryDetailPage from './pages/EntryDetailPage'
 import NewEntryPage from './pages/NewEntryPage'
+import EditEntryPage from './pages/EditEntryPage'
 
 
 

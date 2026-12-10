@@ -90,7 +90,11 @@ function EntryDetailPage() {
     <div>
 
       <Link to="/">Zurück zur Übersicht</Link>
-       <button onClick={handleDelete}>Löschen</button>
+
+      <Link to={'/entry/' + id + '/edit'}>Bearbeiten</Link>
+      <button onClick={handleDelete}>Löschen</button>
+
+
 
       <h2>{entry.term}</h2>
 
@@ -119,11 +123,11 @@ function EntryDetailPage() {
         <p><strong>Kategorie:</strong> {entry.category}</p>
       )}
 
-      {entry.synonyms && (
+      {entry.synonyms && entry.synonyms.length > 0 && (
         <p><strong>Synonyme:</strong> {entry.synonyms.join(', ')}</p>
       )}
 
-      {entry.tags && (
+      {entry.tags && entry.tags.length > 0 && (
         <p><strong>Tags:</strong> {entry.tags.join(', ')}</p>
       )}
 

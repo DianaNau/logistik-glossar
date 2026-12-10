@@ -82,7 +82,11 @@
       ...(definition !== undefined && { definition }),                                   
       ...(category !== undefined && { category }),                                       
       ...(imageUrl !== undefined && { imageUrl }),                                       
-      ...(youtubeUrl !== undefined && { youtubeUrl }),                                   
+      ...(youtubeUrl !== undefined && { youtubeUrl }),
+       ...(youtubeUrl !== undefined && { youtubeUrl }),
+      ...(abbreviation !== undefined && { abbreviation }),
+      ...(synonyms !== undefined && { synonyms }),
+      ...(tags !== undefined && { tags }),                                 
     };                                                                                   
                                                                                          
     writeEntries(entries);                                                               
