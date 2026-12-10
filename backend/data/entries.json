@@ -221,6 +221,7 @@
       "Tour",
       "Fahrer"
     ],
+    "youtubeUrl": "https://www.youtube.com/watch?v=JRbywkNXZbE",
     "createdAt": "2026-12-10"
   },
   {
@@ -298,5 +299,11 @@
       "unfrei"
     ],
     "createdAt": "2026-12-10"
+  },
+  {
+    "id": "c1af746b-867e-45ea-abd6-6444084cf0c9",
+    "term": "Ladungssicherung",
+    "definition": "Sicherung der Ladung auf dem Fahrzeug, damit sie bei Bremsen, Beschleunigen und Kurvenfahrt nicht verrutscht oder herunterfällt.",
+    "createdAt": "2026-12-10T10:47:35.281Z"
   }
 ]

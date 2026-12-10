@@ -37,7 +37,7 @@
                                                                                          
                                                                    
   router.post('/', (req: Request, res: Response) => {                                    
-    const { term, definition, category, imageUrl, youtubeUrl } = req.body;               
+        const { term, definition, category, imageUrl, youtubeUrl, abbreviation, synonyms, tags } = req.body;            
                                                                                          
     if (!term || !definition) {                                                          
       res.status(400).json({ error: 'term und definition sind Pflichtfelder' });         
@@ -50,7 +50,10 @@
       definition, 
       category,                                                                          
       imageUrl,   
-      youtubeUrl,                                                                        
+      youtubeUrl,
+      abbreviation,
+      synonyms, 
+      tags,                                                                       
       createdAt: new Date().toISOString(),                                               
     };                                                                                   
                                                                                          
@@ -71,7 +74,7 @@
       return;                                                                            
     }                                                                                    
                                                                                          
-    const { term, definition, category, imageUrl, youtubeUrl } = req.body;               
+    const { term, definition, category, imageUrl, youtubeUrl, abbreviation, synonyms, tags } = req.body;          
                   
     entries[index] = {                                                                   
       ...entries[index],
