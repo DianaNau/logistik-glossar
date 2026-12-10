@@ -1,18 +1,19 @@
 import { useState, useEffect } from 'react'
-import { useParams, Link } from 'react-router'
+import { useParams, Link, useNavigate } from 'react-router'
 import type { GlossaryEntry } from '../types'
 
 function EntryDetailPage() {
 
-  // 1. ID aus der URL holen
+  //  ID aus der URL holen
   const { id } = useParams()
+  const navigate = useNavigate()
 
   // 2. Zustände
   const [entry, setEntry] = useState<GlossaryEntry | null>(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
 
-  // 3. Eintrag vom Backend laden
+  //  Eintrag vom Backend laden
   useEffect(() => {
 
     fetch('/api/entries/' + id)
@@ -49,7 +50,29 @@ function EntryDetailPage() {
 
   }, [id])
 
-  // 4. Lade- und Fehlerzustand
+    // Eintrag löschen
+  function handleDelete() {
+    if (!window.confirm('Diesen Eintrag wirklich löschen?')) {
+      return
+    }
+
+    fetch('/api/entries/' + id, { method: 'DELETE' })
+      .then((res) => {
+        if (!res.ok) {
+          throw new Error('Fehler beim Löschen')
+        }
+        navigate('/')
+      })
+      .catch((err: unknown) => {
+        if (err instanceof Error) {
+          setError(err.message)
+        } else {
+          setError('Ein unbekannter Fehler ist aufgetreten')
+        }
+      })
+  }
+
+  // Lade- und Fehlerzustand
   if (loading) {
     return <p>Eintrag wird geladen ...</p>
   }
@@ -62,11 +85,14 @@ function EntryDetailPage() {
     return <p>Eintrag nicht gefunden.</p>
   }
 
-  // 5. Eintrag anzeigen
+  //  Eintrag anzeigen
   return (
     <div>
 
       <Link to="/">Zurück zur Übersicht</Link>
+       <button onClick={handleDelete}>Löschen</button>
+
+      <h2>{entry.term}</h2>
 
       <h2>{entry.term}</h2>
 
@@ -104,6 +130,7 @@ function EntryDetailPage() {
     </div>
   )
 }
+
 // Holt die Video-ID aus einem YouTube-Link
 function getYoutubeId(link: string): string | null {
   try {

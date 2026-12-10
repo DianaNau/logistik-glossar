@@ -10,6 +10,9 @@ function NewEntryPage() {
   const [abbreviation, setAbbreviation] = useState('')
   const [imageUrl, setImageUrl] = useState('')
   const [youtubeUrl, setYoutubeUrl] = useState('')
+  const [synonyms, setSynonyms] = useState('')
+  const [tags, setTags] = useState('')
+  
 
     const [error, setError] = useState('')
   const navigate = useNavigate()
@@ -21,13 +24,15 @@ function NewEntryPage() {
     fetch('/api/entries', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
+        body: JSON.stringify({
         term,
         definition,
         category: category || undefined,
         abbreviation: abbreviation || undefined,
         imageUrl: imageUrl || undefined,
         youtubeUrl: youtubeUrl || undefined,
+        synonyms: toList(synonyms),
+        tags: toList(tags),
       }),
     })
       .then((res) => {
@@ -47,6 +52,20 @@ function NewEntryPage() {
         }
       })
   }
+
+  // Macht aus "LKW, Transport, " die Liste ["LKW", "Transport"]
+function toList(text: string): string[] | undefined {
+  const list = text
+    .split(',')
+    .map((item) => item.trim())
+    .filter((item) => item !== '')
+
+  if (list.length === 0) {
+    return undefined
+  }
+
+  return list
+}
 
   // 2. Formular anzeigen
   return (
@@ -86,6 +105,23 @@ function NewEntryPage() {
             type="text"
             value={abbreviation}
             onChange={(e) => setAbbreviation(e.target.value)}
+          />
+        </label>
+                <label>
+          Synonyme (mit Komma trennen)
+          <input
+            type="text"
+            value={synonyms}
+            onChange={(e) => setSynonyms(e.target.value)}
+          />
+        </label>
+
+        <label>
+          Tags (mit Komma trennen)
+          <input
+            type="text"
+            value={tags}
+            onChange={(e) => setTags(e.target.value)}
           />
         </label>
 
