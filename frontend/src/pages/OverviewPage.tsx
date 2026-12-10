@@ -7,9 +7,9 @@ function OverviewPage() {
   // 1. Zustände
   const [entries, setEntries] = useState<GlossaryEntry[]>([])
   const [search, setSearch] = useState('')
+  const [selectedCategory, setSelectedCategory] = useState('')
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
-
 
   // 2. Daten vom Backend laden
   useEffect(() => {

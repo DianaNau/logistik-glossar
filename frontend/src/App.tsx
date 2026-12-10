@@ -20,6 +20,7 @@ function App() {
       <Routes>
         <Route path="/" element={<OverviewPage />} />
         <Route path="/entry/:id" element={<EntryDetailPage />} />
+         <Route path="/entry/:id/edit" element={<EditEntryPage />} />
         <Route path="/new" element={<NewEntryPage />} />
       </Routes>
     </div>
