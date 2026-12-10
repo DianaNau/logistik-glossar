@@ -75,6 +75,16 @@ function EntryDetailPage() {
         <img src={entry.imageUrl} alt={entry.term} className='entry-image' />
       )}
 
+            {entry.youtubeUrl && getYoutubeId(entry.youtubeUrl) && (
+        <iframe
+          width="560"
+          height="315"
+          src={'https://www.youtube-nocookie.com/embed/' + getYoutubeId(entry.youtubeUrl)}
+          title={entry.term} referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        />
+      )}
+
       {entry.abbreviation && (
         <p><strong>Abkürzung:</strong> {entry.abbreviation}</p>
       )}
@@ -93,6 +103,26 @@ function EntryDetailPage() {
 
     </div>
   )
+}
+// Holt die Video-ID aus einem YouTube-Link
+function getYoutubeId(link: string): string | null {
+  try {
+    const url = new URL(link)
+
+    // Form: https://www.youtube.com/watch?v=JRbywkNXZbE
+    if (url.hostname.includes('youtube.com')) {
+      return url.searchParams.get('v')
+    }
+
+    // Form: https://youtu.be/JRbywkNXZbE (Link vom "Teilen"-Button)
+    if (url.hostname === 'youtu.be') {
+      return url.pathname.slice(1)
+    }
+
+    return null
+  } catch {
+    return null
+  }
 }
 
 export default EntryDetailPage
