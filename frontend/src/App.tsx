@@ -1,6 +1,6 @@
 
 import './App.css'
-import { Routes, Route } from 'react-router'
+import { Routes, Route, Link } from 'react-router'
 import OverviewPage from './pages/OverviewPage'
 import EntryDetailPage from './pages/EntryDetailPage'
 import NewEntryPage from './pages/NewEntryPage'
@@ -12,6 +12,9 @@ function App() {
   return (
     <div className="app-container">
       <h1>Logistik-Glossar</h1>
+      <nav>
+        <Link to="/">Übersicht</Link> | <Link to="/new"> Neuer Eintrag</Link>
+      </nav>
 
       <Routes>
         <Route path="/" element={<OverviewPage />} />
